@@ -1,0 +1,158 @@
+/* VARIABLES DE COLOR */
+:root {
+    --bg-dark: #121212; /* Fondo Negro */
+    --text-light: #ffffff; /* Texto Blanco */
+    --neon-yellow: #FFD700; /* Neón Títulos */
+    --neon-cyan: #00FFFF;   /* Neón Acentos */
+    --accent-purple: #8A2BE2; /* Separadores/Tags */
+    --cta-color: #7CFC00;  /* Botón Principal */
+}
+
+/* RESET Y BASE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* --- NUEVOS ESTILOS PARA TRÁILER DESTACADO --- */
+.trailer-destacado {
+    padding: 40px 5%;
+    background-color: #0d0d0d; /* Fondo ligeramente diferente para contraste */
+}
+
+/* Estilos para hacer el video de YouTube adaptable (Responsive) */
+.video-responsive {
+    overflow: hidden;
+    /* Ratio 16:9 - 9 / 16 * 100 = 56.25% */
+    padding-bottom: 56.25%; 
+    position: relative;
+    height: 0;
+    max-width: 800px; /* Limita el ancho máximo del video */
+    margin: 0 auto;
+}
+
+.video-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 3px solid var(--neon-cyan); /* Borde neón para destacar */
+}
+
+/* El h2 de la sección usa la clase neon-cyan que ya tienes */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+/* Clases de color para texto */
+.neon-yellow { color: var(--neon-yellow); }
+.neon-cyan { color: var(--neon-cyan); }
+
+/* --- 1. CABECERA Y HERO --- */
+header {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #000; /* Simulación de fondo oscuro/cinemagraph */
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    text-shadow: 0 0 10px var(--neon-yellow); /* Efecto Neón */
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Temporizador */
+.countdown-timer {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: red;
+    box-shadow: 0 0 8px red;
+    padding: 5px 15px;
+    display: inline-block;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+/* Botón CTA */
+.cta-button {
+    display: block;
+    width: 80%; /* Ocupa más ancho en móvil */
+    max-width: 350px;
+    margin: 0 auto;
+    background-color: var(--cta-color);
+    color: var(--bg-dark);
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 900;
+    border-radius: 50px;
+}
+
+/* --- 2. CARTELERA --- */
+.cartelera-section {
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.cartelera-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.movie-card {
+    background-color: #2e2e2e;
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 400px;
+    text-align: left;
+    border-left: 4px solid var(--neon-cyan);
+}
+
+.movie-card h3 {
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: var(--accent-purple);
+    color: var(--text-light);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin: 10px 0;
+}
+
+.trailer-btn {
+    background-color: var(--neon-cyan);
+    color: var(--bg-dark);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* --- 3. PIE DE PÁGINA --- */
+footer {
+    background-color: #0d0d0d;
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 3px solid var(--neon-yellow);
+}
